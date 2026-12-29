@@ -6,7 +6,7 @@ Effective date: December 29, 2026
 
 Contact: threedoorslabs@gmail.com
 
-CompTIA A+ Core 1 Study Prep is a study app for the CompTIA A+ Core 1 exam. It does not require an account.
+CompTIA A+ Core 1 Study Prep is a study app for the CompTIA A+ Core 1 exam, 220-1201. It does not require an account.
 
 Data we collect
 
