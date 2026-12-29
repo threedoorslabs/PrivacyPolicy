@@ -1,4 +1,4 @@
-# Privacy Policy for A+ Core 1 Study
+Privacy Policy for A+ Core 1 Study
 
 Developer: Three Doors Labs
 
@@ -8,44 +8,44 @@ Contact: threedoorslabs@gmail.com
 
 A+ Core 1 Study is a study app for the CompTIA A+ Core 1 exam. It does not require an account.
 
-## Data we collect
+Data we collect
 
 We do not collect personal data. The app does not ask for your name, email address, or payment information inside the app, and it does not send your study activity to us.
 
-## Data stored on your device
+Data stored on your device
 
 Your answers, scores, and study progress are stored locally on your device so the app can show your progress. This information stays on your device. We cannot see it.
 
-## Data sharing
+Data sharing
 
 We do not sell, share, or transfer your data to third parties, because we do not collect it.
 
-## User-initiated actions
+User-initiated actions
 
 If you choose to report a question, the app opens a prefilled email in your mail app. Nothing is sent unless you send it.
 
 If you choose to export a backup, the app creates a backup file that you control. Nothing is uploaded by the app.
 
-## Advertising and analytics
+Advertising and analytics
 
 The app contains no advertising and no third-party analytics.
 
-## Purchases
+Purchases
 
 Purchases are handled by Google Play. We do not receive or store your payment card details.
 
-## Data retention and deletion
+Data retention and deletion
 
 Local study data remains on your device until you clear the app data or uninstall the app. Uninstalling the app removes its local data from your device, subject to your device backup settings.
 
-## Children
+Children
 
 The app is a general exam-study tool and is not directed at children.
 
-## Changes to this policy
+Changes to this policy
 
 If a future version changes how data is handled, this policy will be updated before or when that version is released, and the effective date above will change.
 
-## Contact
+Contact
 
 Questions about this policy: threedoorslabs@gmail.com
